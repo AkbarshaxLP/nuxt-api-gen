@@ -1,0 +1,6 @@
+{
+  "swaggerUrl": "swaggerSchemaUrl",
+  "outputFile": "apiMethods.ts",
+  "outputPath": "../api/",
+  "rmMethodPrefix": true
+}
